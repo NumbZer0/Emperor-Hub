@@ -120,7 +120,7 @@ local function createKeyUI()
 				gui:Destroy()
 
 				-- Script principal
-				loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/1a3e1d91427502a9"))()
+				loadstring(game:HttpGet("https://raw.githubusercontent.com/NumbZer0/KaiserHub/refs/heads/main/KaiserHub.lua"))()
 
 				-- Expiração
 				task.spawn(function()
